@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Jupyter leftovers
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+~$*.xlsx
+*.pbit.lock
+*.pbix.lock
+
+# OS
+.DS_Store
+Thumbs.db
